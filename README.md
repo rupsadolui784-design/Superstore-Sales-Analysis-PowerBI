@@ -10,19 +10,19 @@ The project transforms sales data into meaningful business insights through inte
 
 Provides a high-level summary of overall business performance through key performance indicators, sales and profit margin trends, shipping mode analysis, regional sales distribution, and segment composition.
 
-![Executive Overview](Screenshots/Page-1-Executive-Overview.jpg)
+![Executive Overview](screenshots/Page-1-Executive-Overview.jpg)
 
 ### Page 2 – Regional & Product Deep-Dive
 
 Focuses on product and regional performance, including sub-category sales distribution, category-wise sales composition, monthly quantity trends, and regional market share.
 
-![Regional and Product Analysis](Screenshots/Page-2-Regional-Product-Analysis.jpg)
+![Regional and Product Analysis](screenshots/Page-2-Regional-Product-Analysis.jpg)
 
 ### Page 3 – Operational Efficiency
 
 Analyzes operational performance through sales and discount correlation, regional order distribution, profitability trends, and order volume across different shipping modes.
 
-![Operational Efficiency](Screenshots/Page-3-Operational-Efficiency.jpg)
+![Operational Efficiency](screenshots/Page-3-Operational-Efficiency.jpg)
 
 ## 📈 Key Performance Indicators
 
@@ -65,7 +65,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 ```text
 Superstore-Sales-Analysis-PowerBI/
 │
-├── Screenshots/
+├── screenshots/
 │   ├── Page-1-Executive-Overview.jpg
 │   ├── Page-2-Regional-Product-Analysis.jpg
 │   └── Page-3-Operational-Efficiency.jpg
