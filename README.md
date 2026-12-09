@@ -70,8 +70,10 @@ Superstore-Sales-Analysis-PowerBI/
 │   ├── Page-2-Regional-Product-Analysis.jpg
 │   └── Page-3-Operational-Efficiency.jpg
 │
+├── Superstore Dashboard.pbix
 ├── Superstore Dashboard.pdf
 │
+├── Project-Insights.md
 └── README.md
 ```
 
