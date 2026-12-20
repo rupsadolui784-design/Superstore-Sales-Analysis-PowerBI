@@ -4,7 +4,7 @@ An interactive, 3-page Power BI dashboard designed to analyze Superstore sales p
 
 The project transforms sales data into meaningful business insights through interactive visualizations, KPI tracking, and detailed analytical views.
 
-## 📊 Dashboard Preview
+## Dashboard Preview
 
 ### Page 1 – Executive Overview
 
@@ -24,7 +24,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 
 ![Operational Efficiency](screenshots/Page-3-Operational-Efficiency.jpg)
 
-## 📈 Key Performance Indicators
+## Key Performance Indicators
 
 | KPI | Value |
 |---|---:|
@@ -34,7 +34,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 | Total Quantity | 4,934 |
 | Average Order Value | $4K |
 
-## 🔍 Key Analytical Areas
+## Key Analytical Areas
 
 - **Sales Performance:** Analyze sales trends across 2022, 2023, and 2024.
 - **Profitability Analysis:** Track profit margins and profitability trends over time.
@@ -44,7 +44,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 - **Discount Analysis:** Examine the relationship between average discounts and total sales.
 - **Operational Efficiency:** Understand business performance through multiple operational indicators.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
@@ -52,7 +52,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 - Data Visualization
 - Business Intelligence
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Develop an interactive business intelligence dashboard.
 - Monitor important sales and profitability KPIs.
@@ -60,7 +60,7 @@ Analyzes operational performance through sales and discount correlation, regiona
 - Analyze shipping and discount-related trends.
 - Present business data through clear and meaningful visualizations.
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 Superstore-Sales-Analysis-PowerBI/
@@ -77,7 +77,7 @@ Superstore-Sales-Analysis-PowerBI/
 └── README.md
 ```
 
-## 📌 Project Outcome
+## Project Outcome
 
 This project demonstrates the application of Power BI for business intelligence and data analytics, combining KPI monitoring, interactive visualizations, and multi-dimensional sales analysis to support data-driven business understanding.
 
